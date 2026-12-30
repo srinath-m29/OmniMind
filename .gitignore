@@ -1,0 +1,14 @@
+# Build & IDE artifacts
+/rust/target/
+/android/.gradle/
+/android/.kotlin/
+/android/build/
+/android/app/build/
+/android/app/src/main/jniLibs/
+/android/local.properties
+*.iml
+.idea/
+.DS_Store
+*.db
+*.db-wal
+*.db-shm

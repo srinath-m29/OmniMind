@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "omnimind-core",
+    "omnimind-ffi",
+]
+resolver = "2"

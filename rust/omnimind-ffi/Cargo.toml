@@ -1,0 +1,15 @@
+[package]
+name = "omnimind-ffi"
+version = "0.1.0"
+edition = "2021"
+description = "Android JNI bridge for OmniMind Rust core"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+jni = "0.21"
+omnimind-core = { path = "../omnimind-core" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["rt-multi-thread"] }
